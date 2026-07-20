@@ -5,7 +5,7 @@ public class WordsCountInString {
     public void m1(){
         String str="Good GOOD morning Hyderabad Hyderabad";
         String str2=str.toUpperCase();
-        String[] str3=str2.split(" ");
+        String[] str3= str2.split(" ");
         Map<String,Integer> map=new HashMap<>();
 
         for(String st:str3){

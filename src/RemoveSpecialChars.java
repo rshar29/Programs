@@ -10,7 +10,6 @@ public class RemoveSpecialChars {
             if(Character.isLetterOrDigit(arr[i])){  //if need to print chats with number -Order123Delivered
                 //if(Character.isLetter(arr[i])){  //if need to print just chars- OrderDelivered
                  sb.append(arr[i]);
-
             }
         }
         System.out.println(sb.toString());
